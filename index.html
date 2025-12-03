@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - Mariana Vivanco</title>
+
+    <style>
+
+    @font-face {
+        font-family: "Lostar";
+        src: url("fonts/Lostar.ttf") format("truetype");
+    }
+
+    @font-face {
+        font-family: "TheSeasons";
+        src: url("fonts/TheSeasons-Regular.otf") format("opentype");
+    }
+
+    :root {
+        --lila: #d7c7ff;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "TheSeasons", serif; 
+    }
+
+    body {
+        background: var(--lila);
+        color: #000;
+    }
+
+    .menu {
+        width: 100%;
+        position: fixed;
+        top: 0;
+        padding: 20px 40px;
+        z-index: 10;
+        background: transparent;
+    }
+
+    .menu ul {
+        display: flex;
+        list-style: none;
+        gap: 40px;
+    }
+
+    .menu a {
+        text-decoration: none;
+        color: #000;
+        font-size: 20px;
+        font-family: "TheSeasons";
+    }
+
+    .portada {
+        height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding-top: 80px;
+    }
+
+    .titulo1, .titulo2, .subtitulo, h3 {
+        font-family: "Lostar";
+    }
+
+    .titulo1, .titulo2 {
+        font-size: 130px;
+        line-height: 100px;
+        text-align: center;
+    }
+
+    .titulo2 {
+        opacity: 0.2;
+        transform: translateY(-30px);
+    }
+
+    .nombre {
+        margin-top: 20px;
+        font-size: 28px;
+        text-align: center;
+        font-family: "TheSeasons";
+    }
+
+    section {
+        padding: 120px 60px;
+    }
+
+    .subtitulo {
+        font-size: 60px;
+        margin-bottom: 30px;
+    }
+    .texto-about {
+        font-size: 26px;
+        line-height: 38px;
+        margin-bottom: 40px;
+    }
+
+    .softwares img {
+        height: 80px;
+        margin-right: 20px;
+    }
+
+    .proyectos {
+        padding-bottom: 150px;
+    }
+
+    .descripcion-proyectos {
+        font-size: 22px;
+        margin-bottom: 60px;
+    }
+
+    .bloque {
+        margin-bottom: 110px;
+    }
+
+    .bloque h3 {
+        font-size: 38px;
+        margin-top: 20px;
+        font-family: "Lostar";
+    }
+
+    .proy-img {
+        width: 100%;
+        max-width: 540px;
+        border-radius: 10px;
+    }
+
+    .proy-txt {
+        font-size: 20px;
+        margin-top: 10px;
+        font-family: "TheSeasons";
+    }
+
+    .contacto-txt {
+        font-size: 26px;
+        line-height: 36px;
+        margin-top: 20px;
+        font-family: "TheSeasons";
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <header class="menu">
+        <nav>
+            <ul>
+                <li><a href="#info">Info</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <section class="portada">
+        <div class="portada-texto">
+            <h1 class="titulo1">PORTAFOLIO</h1>
+            <h1 class="titulo2">PORTAFOLIO</h1>
+            <p class="nombre">Mariana Vivanco</p>
+        </div>
+    </section>
+
+    <section id="info" class="about">
+        <h2 class="subtitulo">Sobre mí ✦</h2>
+        <p class="texto-about">
+            Soy estudiante de Diseño Gráfico en la UNIACC, <br>
+            actualmente en tercer año. Me interesa el <br>
+            diseño editorial, la creación de portadas <br>
+            y la fotografía. Trabajo principalmente con <br>
+            Adobe Illustrator, InDesign y Photoshop,<br>
+            explorando distintas formas de comunicar<br>
+            ideas a través del diseño.<br>
+        </p>
+
+        <div class="softwares">
+            <img src="img/ps.png" alt="Photoshop">
+            <img src="img/ai.png" alt="Illustrator">
+            <img src="img/id.png" alt="InDesign">
+        </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="proyectos">
+        <h2 class="subtitulo">Proyectos Creativos ✦</h2>
+        <p class="descripcion-proyectos">
+            Exploraciones en diseño editorial, identidad visual, packaging y branding.
+        </p>
+
+        <!-- BLOQUES DE PROYECTO (9) -->
+        <div class="bloque">
+            <img src="img/marmool.png" class="proy-img">
+            <h3>Marmol</h3>
+            <p class="proy-txt">Packaging, identidad visual y diseño conceptual inspirados en las cuevas de mármol.<br>
+                Diseño de una línea de seis cervezas artesanales<br>
+                con identidad visual basada en las texturas, colores<br>
+                y formas naturales de las cuevas de mármol del sur de<br>
+                Chile. El proyecto incluye packaging unitario, agrupamiento<br>
+                y almacenamiento, con un enfoque en la sustentabilidad y el<br>
+                cumplimiento de normativas legales. Desarrollado bajo la metodología<br>
+                Design Thinking, integra storytelling, identidad de marca<br>
+                y experiencia de usuario para crear un producto innovador<br>
+                y sensorialmente atractivo.<br>
+
+            </p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/candychill.png" class="proy-img">
+            <h3>Candy Chill</h3>
+            <p class="proy-txt">Anuncio ficticio para campaña.
+
+                Producto ficticio creado para un anuncio publicitario <br>
+                universitario. Se trata de una golosina con una identidad <br>
+                visual fresca y relajada, pensada para transmitir una<br>
+                sensación de disfrute y desconexión. El proyecto incluyó <br>
+                el diseño de marca, concepto creativo y pieza gráfica <br>
+                principal, enfocándose en un público joven que busca <br>
+                momentos de pausa y diversión en su día a día.<br>
+            </p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/foto.png" class="proy-img">
+            <h3>Sesión fotográfica</h3>
+            <p class="proy-txt">Dirección de arte, iluminación y retoque fotográfico.</p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/chocochill.png" class="proy-img">
+            <h3>Chocochill</h3>
+            <p class="proy-txt">Packaging sustentable con chocolates veganos y marshmallow natural.<br>
+                Chocochill es un proyecto de diseño de packaging para un snack de bolitas de chocolate<br>
+                 con marshmallow vegano. La propuesta combina una estética natural y premium, utilizando<br>
+                  papel Kraft sin pegamento y detalles dorados que reflejan su carácter sustentable y<br>
+                  artesanal. El diseño busca transmitir una experiencia de placer consciente, uniendo <br>
+                  salud, sabor y ética en un producto visualmente atractivo.<br>
+            </p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/revista.png" class="proy-img">
+            <h3>Revista Diseño / Cine / Música</h3>
+            <p class="proy-txt">Edición, maquetación y dirección visual.</p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/redisenio.png" class="proy-img">
+            <h3>Rediseño de portada</h3>
+            <p class="proy-txt">Reinterpretación editorial de un clásico literario.</p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/afiche.png" class="proy-img">
+            <h3>Afiche Publicitario</h3>
+            <p class="proy-txt">Exploración visual y composición gráfica.</p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/vector.png" class="proy-img">
+            <h3>Vector + Imagen</h3>
+            <p class="proy-txt">Integración gráfica experimental.</p>
+        </div>
+
+        <div class="bloque">
+            <img src="img/geo.png" class="proy-img">
+            <h3>Composiciones geométricas</h3>
+            <p class="proy-txt">Práctica de forma, equilibrio y ritmo visual.</p>
+        </div>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2 class="subtitulo">Contacto ✦</h2>
+        <p class="contacto-txt">
+            Mariana Vivanco<br>
+            +56 944693405<br>
+            mariana.vivanco@uniacc.edu<br>
+            @maarivivaanco
+        </p>
+    </section>
+
+</body>
+</html>
